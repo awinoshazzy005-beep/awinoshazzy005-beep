@@ -1,4 +1,11 @@
-## Hi there 👋
+## Hi there 👋 I'm Sharon
+
+I'm a 3rd-year **Mathematics & Computer Science** student passionate about **Data Science, Machine Learning, AI, and Software Development**.
+
+- 🔭 **Currently working on:** Building end-to-end data science projects, interactive websites, and competing on Zindi(data science and ML platform).
+- 🌱 **Core Skills & Tools:** Python (`pandas`, `NumPy`, `scikit-learn`), SQL, Git/GitHub, Web Development, and Statistical Modeling.
+- 🎯 **Goal:** Solving real-world problems with data and preparing for Data Science / ML attachments and internships.
+- 📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/feed/)
 
 <!--
 **awinoshazzy005-beep/awinoshazzy005-beep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
